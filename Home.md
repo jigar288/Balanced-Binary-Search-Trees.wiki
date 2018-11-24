@@ -1,6 +1,7 @@
+# Balanced-Binary-Search-Trees
+
+
 Welcome to the Balanced-Binary-Search-Trees wiki!
-
-
 
 
 
@@ -8,7 +9,7 @@ Welcome to the Balanced-Binary-Search-Trees wiki!
 
 
 
-# Balanced-Binary-Search-Trees
+
 A project that implements size balanced binary search trees w/ various operations 
 
 ------------------------------------------------------------------------------------------------
@@ -76,5 +77,4 @@ int num_leq(const T & x)
 int num_range(const T & min, const T & max)
 
 ------------------------------------------------------------------------------------------------
-
 
